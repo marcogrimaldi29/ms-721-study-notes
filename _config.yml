@@ -32,7 +32,8 @@ gh_edit_branch:       "main"
 gh_edit_view_mode:    "edit"
 
 # ── Just the Docs theme settings ──────────────────────────
-color_scheme: dark
+# ms721-dark (_sass/color_schemes/) is the dark scheme with an accessible link colour.
+color_scheme: ms721-dark
 
 logo: "/assets/images/site-mark-no-bg.png"
 
@@ -55,6 +56,9 @@ nav_external_links:
     url:   "https://marcogrimaldi29.com/study-notes/"
 
 # ── Back to top button ───────────────────────────────────────────────
+# Off in the theme, which draws a plain link above the footer banners.
+# _includes/back_to_top.html draws it as a button after them instead,
+# using back_to_top_text.
 back_to_top:      false
 back_to_top_text: "Back to top ↑"
 
