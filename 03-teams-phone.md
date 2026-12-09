@@ -748,10 +748,3 @@ New-CsOnlinePSTNGateway -Fqdn "sbc01.domain.com" `
 | Remote workers must give an accurate emergency address from home | Emergency calling policy with **External location lookup mode** on |
 | Client matches its network site but gets no emergency address | IPv6 client reporting **/128** — add the IPv4 subnet, switch/port or Wi-Fi access point to the LIS |
 | Unassigned Direct Routing numbers don't appear in the Teams admin center | **Upload** them to the number inventory (`New-CsOnlineDirectRoutingTelephoneNumberUploadOrder`) |
-
----
-
-[← Previous: 02 — Meetings, Webinars & Town Halls](/ms-721-study-notes/02-meetings-webinars-townhalls/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 04 — Teams Rooms & Devices](/ms-721-study-notes/04-teams-rooms-devices/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }

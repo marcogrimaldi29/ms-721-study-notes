@@ -374,10 +374,3 @@ Like webinars, advanced town hall features moved from Teams Premium to **Enterpr
 | Leadership wants to test watermarks and branding with 20 users before buying | **Teams Premium admin trial** (30 days, 25 licenses) from the Teams admin center |
 | Admin needs to approve users' requests for Teams Premium | **Teams Premium dashboard** → **Licenses** → License requests |
 | Webinar organizer wants breakout rooms for 400 attendees | Supported — breakout rooms work in events with **up to 1,000 attendees** |
-
----
-
-[← Previous: 01 — Plan & Design Systems](/ms-721-study-notes/01-plan-design-systems/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 03 — Teams Phone](/ms-721-study-notes/03-teams-phone/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }
