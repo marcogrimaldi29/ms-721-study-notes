@@ -393,9 +393,3 @@ flowchart LR
 | Direct Routing Docs | [Direct Routing](https://learn.microsoft.com/en-us/MicrosoftTeams/direct-routing-landing-page) |
 | Teams Rooms Docs | [Teams Rooms](https://learn.microsoft.com/en-us/MicrosoftTeams/rooms/) |
 | Emergency Calling | [Emergency Calling Docs](https://learn.microsoft.com/en-us/MicrosoftTeams/what-are-emergency-locations-addresses-and-call-routing) |
-
----
-
-[← Previous: 04 — Teams Rooms & Devices](/ms-721-study-notes/04-teams-rooms-devices/){: .btn .btn-outline .fs-5 .mr-2 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }

@@ -387,10 +387,3 @@ Teams Rooms on Windows can be configured via an XML file (`SkypeSettings.xml`):
 | Meeting room has third-party Cisco video system | **Cloud Video Interop (CVI)** or **Direct Guest Join** |
 | Need to manage 200 Teams Rooms remotely | **Teams Rooms Pro** license + **Pro Management portal** |
 | Conference room whiteboard needs to be shared in Teams meeting | **Content camera** with intelligent capture (Windows only) |
-
----
-
-[← Previous: 03 — Teams Phone](/ms-721-study-notes/03-teams-phone/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 05 — Quick Reference Cheatsheet](/ms-721-study-notes/05-quick-reference-cheatsheet/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }

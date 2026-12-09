@@ -603,10 +603,3 @@ Controls media behavior based on whether a user is on a managed or external netw
 | Existing Poly and Yealink SIP desk phones must work with Teams | **SIP Gateway** (compatible devices, basic calling) |
 | Customer service needs skill-based routing and CRM integration | **Certified contact center solution** (Connect, Extend or Unify model) |
 | Lobby phone needs call park and voicemail | **Teams Shared Space** license + **Advanced calling** on the common area phone |
-
----
-
-[← Previous: 00 — Teams Voice Fundamentals](/ms-721-study-notes/00-teams-voice-fundamentals/){: .btn .btn-outline .fs-5 .mr-2 }
-[Next → 02 — Meetings, Webinars & Town Halls](/ms-721-study-notes/02-meetings-webinars-townhalls/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }

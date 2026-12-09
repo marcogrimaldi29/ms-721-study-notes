@@ -308,9 +308,3 @@ Get-CsOnlineVoiceRoutingPolicy
 | Teams Rooms Overview | [Teams Rooms Docs](https://learn.microsoft.com/en-us/MicrosoftTeams/rooms/) |
 | Network Readiness | [Prepare Network for Teams](https://learn.microsoft.com/en-us/MicrosoftTeams/prepare-network) |
 | Teams Licensing | [Teams Add-on Licensing](https://learn.microsoft.com/en-us/MicrosoftTeams/teams-add-on-licensing/microsoft-teams-add-on-licensing) |
-
----
-
-[Next → 01 — Plan & Design Collaboration Communications Systems](/ms-721-study-notes/01-plan-design-systems/){: .btn .btn-primary .fs-5 }
-
-[🏠 Home](/ms-721-study-notes/){: .btn .btn-outline .fs-3 }
