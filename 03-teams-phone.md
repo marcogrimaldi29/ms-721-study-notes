@@ -482,7 +482,7 @@ flowchart TD
 Grant-CsTeamsCallingPolicy -Group "sales@contoso.com" -PolicyName "SalesCallingPolicy" -Rank 1
 
 # Assign a caller ID policy to a group (group object ID, SIP or email address)
-Grant-CsCallingLineIdentity -Group "d8ebfa45-0f28-4d2d-9bcc-b158a49e2d17" -PolicyName "MainLineCallerID" -Rank 2
+Grant-CsCallingLineIdentity -Group "<group-object-id>" -PolicyName "MainLineCallerID" -Rank 2
 
 # See which groups have a calling policy assigned
 Get-CsGroupPolicyAssignment -PolicyType TeamsCallingPolicy
